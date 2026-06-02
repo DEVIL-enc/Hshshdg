@@ -1,1 +1,2 @@
-# Hshshdg
+# AutoShopify
+AutoShopify Bot
