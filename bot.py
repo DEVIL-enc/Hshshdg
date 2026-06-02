@@ -11,10 +11,10 @@ from telethon import TelegramClient, events, Button
 
 CHECKER_API_URL = 'https://afuona.up.railway.app/shopify'
 
-API_ID = 33990838
-API_HASH = 'db2493f3d099768a43becc7b2f2c5226'
-BOT_TOKEN = '7960823066:AAF_FXIRobjsLFcmJx8wYy-HH_7vI9lJTUQ'
-ADMIN_IDS = [6601184733]
+API_ID = 39825025
+API_HASH = '47170fd9a11b3f591bbc56849519f0f8'
+BOT_TOKEN = '7415995546:AAHxcXy-WLviEaPPgAqKfq0w7M0Xq8Jyg1U'
+ADMIN_IDS = [1707478010]
 
 def is_admin(user_id):
     return user_id in ADMIN_IDS
